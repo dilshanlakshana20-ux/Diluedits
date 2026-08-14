@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Dilu Edits</title>
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: white;
+    min-height: 100vh;
+
+    background:
+        radial-gradient(circle at 10% 20%, #ff00cc, transparent 30%),
+        radial-gradient(circle at 90% 80%, #00ffff, transparent 30%),
+        linear-gradient(135deg, #050014, #16002d, #001c2e);
+}
+
+/* TITLE */
+
+.title {
+    text-align: center;
+    padding: 70px 20px 40px;
+}
+
+.title h1 {
+    font-size: 60px;
+    letter-spacing: 5px;
+
+    text-shadow:
+        0 0 10px #ff00cc,
+        0 0 25px #00ffff;
+}
+
+.title p {
+    margin-top: 15px;
+    color: #ddd;
+}
+
+
+/* CATEGORY BUTTONS */
+
+.categories {
+    text-align: center;
+    margin: 20px;
+}
+
+.categories button {
+    border: none;
+    padding: 13px 28px;
+    margin: 6px;
+
+    border-radius: 30px;
+
+    background: rgba(255,255,255,0.12);
+    color: white;
+
+    font-size: 16px;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.categories button:hover {
+    background: #ff00cc;
+
+    box-shadow:
+        0 0 15px #ff00cc,
+        0 0 25px #00ffff;
+}
+
+
+/* ADD BUTTON */
+
+.add {
+    text-align: center;
+    margin: 25px;
+}
+
+.add button {
+    font-size: 25px;
+
+    width: 55px;
+    height: 55px;
+
+    border-radius: 50%;
+    border: none;
+
+    background: #00ffff;
+    color: #050014;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 0 15px #00ffff;
+}
+
+.add p {
+    margin-top: 8px;
+    color: #ccc;
+}
+
+
+/* PROJECTS */
+
+.projects {
+    padding: 30px 8%;
+}
+
+.projects h2 {
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 35px;
+}
+
+
+/* GALLERY */
+
+.gallery {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(250px, 1fr));
+
+    gap: 25px;
+}
+
+
+/* PHOTO CARD */
+
+.project {
+    background: rgba(255,255,255,0.10);
+
+    padding: 12px;
+
+    border-radius: 20px;
+
+    backdrop-filter: blur(10px);
+
+    transition: 0.4s;
+}
+
+.project:hover {
+    transform: translateY(-8px);
+
+    box-shadow:
+        0 0 20px #ff00cc,
+        0 0 40px #00ffff;
+}
+
+.project img {
+    width: 100%;
+    height: 300px;
+
+    object-fit: cover;
+
+    border-radius: 15px;
+}
+
+.project h3 {
+    text-align: center;
+    padding: 15px 5px;
+}
+
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 50px 20px 30px;
+
+    color: #aaa;
